@@ -11,7 +11,7 @@
 - SQL / データモデリング（DWH・スタースキーマ設計）
 
 ## 🚀 個人開発
-- [RetroLoop](https://github.com/ay5399/retro-loop) — 問い返して、改善が根付くまで追うAIふりかえりツール（Next.js / Prisma / Claude API、開発中）
+- [RetroLoop](https://github.com/ay5399/retro-loop) — 問い返して、改善が根付くまで追うAIふりかえりツール（Next.js / Prisma / Gemini API、開発中）
 
 ## 🌱 OSSコントリビュート
 - [apache/devlake #9233](https://github.com/apache/devlake/pull/9233) — KiroプラグインをAWS SDK for Go v2へ移行（マージ済み）
